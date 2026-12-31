@@ -1,16 +1,27 @@
-# React + Vite
+# React-Dashboard-Ai-07
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive, interactive CRM dashboard built with React + Vite.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. Install Node.js (LTS).
+2. Open this folder in VS Code.
+3. Open the terminal and run:
 
-## React Compiler
+```bash
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+4. Open the local URL shown by Vite (usually http://localhost:5173).
 
-## Expanding the Oxlint configuration
+## Working features
+- Responsive sidebar with active navigation states.
+- Graphs / Texts / Profile and ticket/channel views.
+- Search tickets from the top search field.
+- Toggle Created and Solved chart series from the legend.
+- Click Messages and Emails to open their filtered ticket views.
+- Download a real CSV ticket report from the sidebar or table view.
+- Profile menu, notification feedback, and statement action.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Charts and ticket values are sample/demo data for the assignment.
